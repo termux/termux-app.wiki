@@ -2,7 +2,7 @@ Support for android 5 and 6 was [re-added](https://github.com/termux/termux-app/
 
 Until termux-app 0.119 is released users can install an apt-android-5 artifact from github CI builds: https://github.com/termux/termux-app/actions/workflows/debug_build.yml?query=branch%3Amaster+event%3Apush
 
-**Do not install termux app from [archive.org](https://archive.org/details/termux-repositories-legacy) as they will not work anymore.**
+**Do not install termux-app from [archive.org](https://archive.org/details/termux-repositories-legacy) as it will not work anymore.**
 
 The updated, android-5 compatible app uses these repos:
 
