@@ -199,7 +199,9 @@ pluginResultsServiceIntent.putExtra(PluginResultsService.EXTRA_EXECUTION_ID, exe
 // execution will be returned since pending intent will be cancelled by android
 // after the first result has been sent back via the pending intent and termux
 // will not be able to send more.
-PendingIntent pendingIntent = PendingIntent.getService(MainActivity.this, executionId, pluginResultsServiceIntent, PendingIntent.FLAG_ONE_SHOT);
+PendingIntent pendingIntent = PendingIntent.getService(MainActivity.this, executionId,
+    pluginResultsServiceIntent,
+    PendingIntent.FLAG_ONE_SHOT | (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S ? PendingIntent.FLAG_MUTABLE : 0));
 intent.putExtra(RUN_COMMAND_SERVICE.EXTRA_PENDING_INTENT, pendingIntent);
 
 try {
