@@ -75,7 +75,7 @@ The extra constant values are defined by [`TermuxConstants`] class of the [`term
 
 - The `String` `RUN_COMMAND_SERVICE.EXTRA_COMMAND_PATH` extra for absolute path of command. (**mandatory**)  
 - The `String[]` `RUN_COMMAND_SERVICE.EXTRA_ARGUMENTS` extra for arguments to the **executable** of the command (not `stdin` script).  
-- The `boolean` `RUN_COMMAND_SERVICE.EXTRA_REPLACE_COMMA_ALTERNATIVE_CHARS_IN_ARGUMENTS` extra whether to for whether to replace comma alternative characters in arguments with comma characters. This defaults to `false`. Check [2aafcf84](https://github.com/termux/termux-app/commit/2aafcf84) for details. *Requires Termux app version `>= 0.115`*.  
+- The `boolean` `RUN_COMMAND_SERVICE.EXTRA_REPLACE_COMMA_ALTERNATIVE_CHARS_IN_ARGUMENTS` extra for whether to replace comma alternative characters in arguments with comma characters. This defaults to `false`. Check [2aafcf84](https://github.com/termux/termux-app/commit/2aafcf84) for details. *Requires Termux app version `>= 0.115`*.  
 - The `String` `RUN_COMMAND_SERVICE.EXTRA_COMMA_ALTERNATIVE_CHARS_IN_ARGUMENTS` extra for the comma alternative characters in arguments that should be replaced instead of the default alternate comma character `(U+201A, &sbquo;, &#8218;, single low-9 quotation mark)`. *Requires Termux app version `>= 0.115`*.  
 - The `String` `RUN_COMMAND_SERVICE.EXTRA_STDIN` extra for `stdin` of the command. *Requires Termux app version `>= 0.109`*.  
 - The `String` `RUN_COMMAND_SERVICE.EXTRA_WORKDIR` extra for current working directory of command. This defaults to `TermuxConstants.TERMUX_HOME_DIR_PATH`.  
